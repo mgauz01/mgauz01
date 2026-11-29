@@ -4,9 +4,11 @@
   <img src="./assets/ascii-flow-v8.gif" alt="ASCII flow banner: MGAUZ01 cloud ops terminal" width="100%" />
 </p>
 
-**Senior Platform Engineer.** I build infrastructure that stays up, scales under load, and recovers without a war room. My wheelhouse is automation, reliability, and the platform layers people ONLY notice when they break. I've shipped enough infastructure to know the recognize the weak points before they break. Lately majority of work has been revolving AI infrastructure: RAG with Pinecone, LangChain, and AWS Bedrock.
+**Senior Platform Engineer.** I build infrastructure that stays up, scales under load, and recovers without a war room. My wheelhouse is automation, reliability, and the platform layers people ONLY notice when they break. I've shipped enough infrastructure to recognize the weak points before they fail.
 
-Backend engineer by background. Public experiments and side projects live on this GitHub.
+Lately most of my work has been platform and security engineering for AI products on AWS: EKS, OpenTofu and Terragrunt through GitOps, zero-trust CI/CD with OIDC, SOC 2, and OpenTelemetry observability.
+
+Backend engineer by background (Python, Go, TypeScript). Public experiments and side projects live on this GitHub.
 
 ## Certifications
 
@@ -45,3 +47,9 @@ Backend engineer by background. Public experiments and side projects live on thi
 - **Kubernetes operations** - EKS design, autoscaling, VPC segmentation, workload reliability
 - **DevOps automation** - GitHub Actions, ArgoCD, CodePipeline, modern release cycles
 - **Production resilience** - CloudWatch, Prometheus, Grafana, IAM zero-trust, Route 53
+
+## Contact
+
+<p align="center">
+  <a href="https://t.me/xBringItOn"><img src="./assets/contact-telegram.svg" alt="Message me on Telegram" height="28" /></a>
+</p>
