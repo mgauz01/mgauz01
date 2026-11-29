@@ -11,12 +11,8 @@ Backend engineer by background. Public experiments and side projects live on thi
 ## Certifications
 
 <p align="center">
-  <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/">
-    <img src="./assets/cert-solutions-architect-associate.svg" alt="AWS Certified Solutions Architect Associate" height="28" />
-  </a>
-  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/">
-    <img src="./assets/cert-cloud-practitioner.svg" alt="AWS Certified Cloud Practitioner" height="28" />
-  </a>
+  <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"><img src="./assets/cert-solutions-architect-associate.svg" alt="AWS Certified Solutions Architect Associate" height="28" /></a>
+  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="./assets/cert-cloud-practitioner.svg" alt="AWS Certified Cloud Practitioner" height="28" /></a>
 </p>
 
 ## Tech Stack
