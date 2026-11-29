@@ -6,7 +6,7 @@
 
 **Senior Platform Engineer.** I build infrastructure that stays up, scales under load, and recovers without a war room. My wheelhouse is automation, reliability, and the platform layers people ONLY notice when they break. I've shipped enough infrastructure to recognize the weak points before they fail.
 
-As of late most of my work has been platform and security engineering for AI products on AWS: EKS, OpenTofu and Terragrunt through GitOps, zero-trust CI/CD with OIDC, SOC 2, and OpenTelemetry observability.
+As of late I've been platform and security engineering for AI products on AWS: EKS, OpenTofu and Terragrunt through GitOps, zero-trust CI/CD with OIDC, SOC 2, and OpenTelemetry observability.
 
 Backend engineer by background (Python, Go, TypeScript). Public experiments and side projects live on this GitHub.
 
